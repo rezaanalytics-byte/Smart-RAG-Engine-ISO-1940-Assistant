@@ -1,2 +1,18 @@
-# Smart-RAG-Engine---ISO-1940-Assistant
-An intelligent RAG (Retrieval-Augmented Generation) system for querying ISO 1940 mechanical balancing standards. Supports multi-document PDF processing, Persian/English bilingual queries, automatic table extraction, and precise engineering calculations. Built with LangChain, ChromaDB, and Sinox API.
+# 🧠 Smart RAG Engine - ISO 1940 Assistant
+
+موتور هوشمند پرسش‌وجو بر اساس استاندارد ISO 1940 (بالانس مکانیکی روتورها)
+
+## ✨ ویژگی‌ها
+
+- ✅ پشتیبانی از چندین PDF (ISO 1940-1 و ISO 1940-2)
+- ✅ پرسش به فارسی و انگلیسی
+- ✅ ترجمه خودکار سوالات فارسی به انگلیسی
+- ✅ استخراج هوشمند جداول از PDF
+- ✅ محاسبات مهندسی دقیق (U_per, G grade, etc.)
+- ✅ تشخیص هوشمند NOT_FOUND (جلوگیری از توهم)
+- ✅ استفاده از API ایرانی Sinox (بدون Rate Limit در نسخه پولی)
+
+## 🚀 نصب
+
+```bash
+pip install -r requirements.txt
