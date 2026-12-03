@@ -3,7 +3,6 @@
 # 🧠 Smart RAG Engine - ISO 1940 Assistant
 
 ### 🇬🇧 AI-Powered Question Answering for Mechanical Balancing Standards
-### 🇮🇷 دستیار هوشمند پرسش‌وجو برای استانداردهای بالانس مکانیکی
 
 [![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)](https://python.org)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
@@ -35,6 +34,26 @@
 # Clone the repository
 git clone https://github.com/rezaanalytics-byte/Smart-RAG-Engine-ISO-1940-Assistant.git
 cd Smart-RAG-Engine-ISO-1940-Assistant
+
+
+# 🧠 Smart RAG Engine - ISO 1940 Assistant
+
+موتور هوشمند پرسش‌وجو بر اساس استاندارد ISO 1940 (بالانس مکانیکی روتورها)
+
+## ✨ ویژگی‌ها
+
+- ✅ پشتیبانی از چندین PDF (ISO 1940-1 و ISO 1940-2)
+- ✅ پرسش به فارسی و انگلیسی
+- ✅ ترجمه خودکار سوالات فارسی به انگلیسی
+- ✅ استخراج هوشمند جداول از PDF
+- ✅ محاسبات مهندسی دقیق (U_per, G grade, etc.)
+- ✅ تشخیص هوشمند NOT_FOUND (جلوگیری از توهم)
+- ✅ استفاده از API ایرانی Sinox (بدون Rate Limit در نسخه پولی)
+
+## 🚀 نصب
+
+```bash
+pip install -r requirements.txt
 
 # Create virtual environment (optional but recommended)
 python -m venv venv
