@@ -4,8 +4,7 @@ venv/
 __pycache__/
 *.pyc
 
-# Data (optional - don't upload large PDFs)
-data/*.pdf
+# Cache
 chroma_db/
 
 # IDE
@@ -15,3 +14,9 @@ chroma_db/
 # OS
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# Python
+*.egg-info/
+dist/
+build/
